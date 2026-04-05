@@ -1,19 +1,17 @@
-# Trip Management App (Flutter)
+## Architecture
 
-## Features
-- One Way, Round Trip, Multi-City
-- Dynamic Segments
-- Date Picker
-- Validation
-- Provider State Management
+This project follows a Provider-based architecture:
 
-## Tech Stack
-- Flutter
-- Provider
+- **UI Layer (Screens):**
+  Handles user interaction and displays data (TripFormScreen, SummaryScreen, SplashScreen)
 
-## How to Run
-flutter pub get
-flutter run
+- **State Management (Provider):**
+  Uses ChangeNotifier to manage app state, handle business logic, and validations
 
-## Author
-Awais sohale khan
+- **Model Layer:**
+  Defines data structures such as Trip and TripSegment
+
+### Data Flow:
+User Input → UI → Provider → Model → UI Update
+
+This separation ensures clean, scalable, and maintainable code.
